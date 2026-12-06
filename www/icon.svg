@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+  <title id="title">Wangamu Dairy Farm cow</title>
+  <rect width="128" height="128" rx="30" fill="#214d3a"/>
+  <!-- Broad cow ears sit behind the head. -->
+  <path d="M38 43C27 34 16 36 10 44c7 11 17 17 29 18m51-19c11-9 22-7 28 1-7 11-17 17-29 18" fill="#f7f3df" stroke="#d8e4cf" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Short upward horns make the animal unmistakably bovine. -->
+  <path d="M43 38c-7-7-9-14-7-21 8 2 14 8 17 18m32 3c3-10 9-16 17-19 2 7 0 14-7 21" fill="#dfbe71" stroke="#f3dfaa" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M37 38c5-8 15-12 27-12s22 4 27 12l4 21c-1 19-7 33-16 42l-4 11c-1 4-6 7-11 7s-10-3-11-7l-4-11c-9-9-15-23-16-42z" fill="#f7f3df"/>
+  <!-- Charcoal coat markings and eyes. -->
+  <path d="M43 42c6-8 13-11 20-11v18c-6 5-13 7-20 4zm22-11c8 0 15 3 20 11v21c-7 2-14-1-20-6z" fill="#31543a"/>
+  <path d="M47 59c4-3 9-3 13 0m8 0c4-3 9-3 13 0" fill="none" stroke="#fffefa" stroke-width="3.2" stroke-linecap="round"/>
+  <circle cx="53" cy="60" r="2.1" fill="#173827"/><circle cx="75" cy="60" r="2.1" fill="#173827"/>
+  <!-- A broad, squared muzzle with two nostrils. -->
+  <path d="M44 77c6-5 34-5 40 0l-4 16c-5 7-27 7-32 0z" fill="#dfbe71"/>
+  <ellipse cx="54" cy="84" rx="2.2" ry="3.3" fill="#735a32"/><ellipse cx="74" cy="84" rx="2.2" ry="3.3" fill="#735a32"/>
+  <path d="M59 94c3 2 7 2 10 0" fill="none" stroke="#735a32" stroke-width="2.2" stroke-linecap="round"/>
+  <!-- Small farm bell. -->
+  <path d="M59 103h10l3 7H56z" fill="#dfbe71"/><circle cx="64" cy="112" r="2.2" fill="#f7f3df"/>
+  <path d="M20 49l7 5" stroke="#dfbe71" stroke-width="4" stroke-linecap="round"/><path d="M108 49l-7 5" stroke="#dfbe71" stroke-width="4" stroke-linecap="round"/>
+</svg>

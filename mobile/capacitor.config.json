@@ -1,0 +1,7 @@
+{
+  "appId": "com.wangamu.dairy",
+  "appName": "Wangamu Dairy",
+  "webDir": "www",
+  "backgroundColor": "#f7f6ef",
+  "android": { "allowMixedContent": false }
+}

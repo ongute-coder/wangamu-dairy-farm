@@ -1,0 +1,17 @@
+{
+  "name": "wangamu-dairy-android",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Android wrapper that bundles the Wangamu Dairy Farm app so it works with no internet",
+  "dependencies": {
+    "@capacitor/android": "^6.2.0",
+    "@capacitor/cli": "^6.2.0",
+    "@capacitor/core": "^6.2.0",
+    "@capacitor/filesystem": "^6.0.0",
+    "@capacitor/share": "^6.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/assets": "^3.0.5",
+    "sharp": "^0.33.5"
+  }
+}

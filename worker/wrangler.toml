@@ -1,0 +1,8 @@
+# Optional: only if you deploy with the wrangler command line. The dashboard method needs no file.
+name = "wangamu-farm-sync"
+main = "worker.js"
+compatibility_date = "2026-01-01"
+
+[[kv_namespaces]]
+binding = "FARM_KV"
+id = "PASTE_YOUR_KV_NAMESPACE_ID_HERE"
