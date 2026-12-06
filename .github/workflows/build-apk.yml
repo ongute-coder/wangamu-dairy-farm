@@ -37,11 +37,6 @@ jobs:
           npx cap add android
           npx cap sync android
 
-      - name: App icon
-        working-directory: mobile
-        continue-on-error: true
-        run: npx capacitor-assets generate --android --iconBackgroundColor '#214d3a' --iconBackgroundColorDark '#214d3a' --splashBackgroundColor '#214d3a' --splashBackgroundColorDark '#214d3a'
-
       - name: Build APK
         working-directory: mobile/android
         run: ./gradlew assembleDebug --no-daemon
